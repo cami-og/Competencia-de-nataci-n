@@ -1,0 +1,11 @@
+ID,Nombre,Apellido,Sexo,Oro,Plata,Bronce
+COF01,Camila,Olivares,F,1,0,0
+ABF02,Ana,Bell,F,0,0,0
+LLF03,Luciana,Lang,F,0,1,0
+DDF04,Diana,Diaz,F,0,0,0
+LRF05,Luna,Ramirez,F,0,0,0
+KAF06,Karla,Álvarez,F,0,0,1
+SVM07,Santiago,Velez,M,0,1,0
+LHM08,Luis,Hamilton,M,0,0,0
+ECM09,Emiliano,Cambell,M,1,0,0
+ERM10,Emilio,Ruiz,M,0,0,1

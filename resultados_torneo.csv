@@ -1,0 +1,30 @@
+REPORTE OFICIAL DEL TORNEO,Torneo UDLAP
+
+RANKING GLOBAL DE MEDALLAS (PONDERADO)
+Posicion,ID,Atleta,Sexo,Oro (3pts),Plata (2pts),Bronce (1pt),Total Medallas,Puntos Totales
+1,COF01,Camila Olivares,F,1,0,0,1,3
+2,ECM09,Emiliano Cambell,M,1,0,0,1,3
+3,LLF03,Luciana Lang,F,0,1,0,1,2
+4,SVM07,Santiago Velez,M,0,1,0,1,2
+5,ERM10,Emilio Ruiz,M,0,0,1,1,1
+6,KAF06,Karla Álvarez,F,0,0,1,1,1
+7,ABF02,Ana Bell,F,0,0,0,0,0
+8,DDF04,Diana Diaz,F,0,0,0,0,0
+9,LHM08,Luis Hamilton,M,0,0,0,0,0
+10,LRF05,Luna Ramirez,F,0,0,0,0,0
+
+MATRICES DE RESULTADOS POR EVENTO
+Evento:,100m Crol (F),Record Mundial:,51.71s,Estado:,Finalizado (Premiado)
+Heat 1,[ Carril Vacío ],Ana (DQ),Luciana (78.00s),Camila (74.00s),Diana (80.00s),Ganador: Camila Olivares (74.00s)
+Heat 2,[ Carril Vacío ],[ Carril Vacío ],Luna (80.09s),Karla (79.00s),[ Carril Vacío ],Ganador: Karla Álvarez (79.00s)
+
+Evento:,50m Crol (M),Record Mundial:,20.91s,Estado:,Finalizado (Premiado)
+Heat 1,[ Carril Vacío ],Santiago (32.99s),Luis (DQ),Emiliano (32.97s),Emilio (33.08s),[ Carril Vacío ],Ganador: Emiliano Cambell (32.97s)
+
+Evento:,200m Crol (F),Record Mundial:,112.23s,Estado:,Empate (Swim-Off)
+Heat 1,Luna (200.00s),Luciana (201.00s),Diana (199.00s),Karla (201.00s),Ganador: Diana Diaz (199.00s)
+
+Evento:,400m Crol (F),Record Mundial:,235.38s,Estado:,En curso
+Heat 1,Diana (Sin tiempo),Ana (Sin tiempo),Luciana (Sin tiempo),[ Carril Vacío ],Ganador: Pendiente
+Heat 2,[ Carril Vacío ],Luna (Sin tiempo),Karla (Sin tiempo),[ Carril Vacío ],Ganador: Pendiente
+
